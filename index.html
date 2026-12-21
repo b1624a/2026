@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>冬至迎福圓 ‧ 歲末感恩｜ 玲珠 敬賀</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <main class="container">
+    <!-- 頂部切換控制列 -->
+    <nav class="switch-bar" aria-label="賀卡切換">
+      <button id="btn-solstice" class="tab-btn active" type="button">
+        <span class="dot"></span> 冬至迎福圓
+      </button>
+      <button id="btn-yearend" class="tab-btn" type="button">
+        <span class="dot"></span> 歲末感恩辭舊迎新
+      </button>
+    </nav>
+
+    <!-- 賀卡外框（古典窗櫺與鎏金邊框） -->
+    <section class="card-wrapper">
+      <div class="corner corner-tl"></div>
+      <div class="corner corner-tr"></div>
+      <div class="corner corner-bl"></div>
+      <div class="corner corner-br"></div>
+
+      <!-- 賀卡 1：冬至迎福圓 -->
+      <article id="card-solstice" class="greeting-card active">
+        <div class="badge-year">歲次丙午 ‧ 二零二六冬至</div>
+        
+        <header class="card-header">
+          <div class="vertical-title">冬至迎福圓</div>
+          <div class="sub-motto">晝短情長 ‧ 闔家團圓</div>
+        </header>
+
+        <!-- 純 CSS 繪製湯圓碗插畫 -->
+        <div class="illustration-solstice" id="bowl-interactive" title="點擊福圓碗領取冬至小祝福">
+          <div class="steam-group">
+            <div class="steam steam-1"></div>
+            <div class="steam steam-2"></div>
+            <div class="steam steam-3"></div>
+          </div>
+          <div class="bowl">
+            <div class="soup">
+              <div class="tangyuan ty-white"></div>
+              <div class="tangyuan ty-pink"></div>
+              <div class="tangyuan ty-white small"></div>
+              <div class="tangyuan ty-gold"></div>
+            </div>
+            <div class="bowl-body">
+              <div class="bowl-pattern"></div>
+            </div>
+          </div>
+          <p class="hint-text" id="solstice-hint">輕點福圓碗，舀一碗暖心祝福</p>
+        </div>
+
+        <div class="card-body">
+          <p class="salutation">親愛的朋友與貴人：</p>
+          <p class="content-text">
+            天時人事日相催，冬至陽生春又來。<br />
+            歲次丙午，寒冬之際，願您與家人圍坐一堂，<br />
+            品一碗熱騰騰的福圓，暖胃亦暖心。<br />
+            願您生活如湯圓般圓滿甜蜜，事事順遂安康。
+          </p>
+        </div>
+
+        <footer class="card-footer">
+          <div class="signature-box">
+            <span class="date-label">2026 年 12 月 ‧ 冬至吉日</span>
+            <span class="sender"> 玲珠 敬祝 平安喜樂</span>
+          </div>
+          <div class="seal" aria-hidden="true"> 玲珠<br />敬賀</div>
+        </footer>
+      </article>
+
+      <!-- 賀卡 2：歲末感恩 2026 丙午 -> 2027 丁未 -->
+      <article id="card-yearend" class="greeting-card">
+        <div class="badge-year">2026 丙午辭歲 ‧ 2027 丁未迎新</div>
+
+        <header class="card-header">
+          <div class="vertical-title">歲末感恩</div>
+          <div class="sub-motto">銘感于心 ‧ 策馬迎羊</div>
+        </header>
+
+        <!-- 東方燈籠與太陽裝飾 -->
+        <div class="illustration-yearend">
+          <div class="sun-disc">
+            <span class="zodiac-transition">丙午 <span class="arrow">➜</span> 丁未</span>
+          </div>
+          <div class="lantern lantern-left">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">福</div>
+            <div class="lantern-tassel"></div>
+          </div>
+          <div class="lantern lantern-right">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">順</div>
+            <div class="lantern-tassel"></div>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="salutation">敬愛的夥伴與好友：</p>
+          <p class="content-text">
+            歲月如流，轉眼 2026（歲次丙午）即將邁入尾聲，<br />
+            我們也正滿懷期盼地迎向 2027（歲次丁未）新的一年。<br />
+            感謝這一路上您的信任、支持與愛護，<br />
+            每一次攜手與鼓勵，都是前行最溫暖的力量。<br />
+            願新歲祥瑞盈門，宏圖大展，闔家福壽綿長！
+          </p>
+        </div>
+
+        <footer class="card-footer">
+          <div class="signature-box">
+            <span class="date-label">歲次丙午年臘月 ‧ 感恩同行</span>
+            <span class="sender"> 玲珠 敬祝 順遂安康</span>
+          </div>
+          <div class="seal" aria-hidden="true">吉慶<br />有餘</div>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
